@@ -70,8 +70,6 @@ body {
 }
 
 .hero {
-  border-bottom: 0.5px solid var(--color-border-tertiary);
-  padding-bottom: 2.5rem;
   margin-bottom: 2.5rem;
 }
 
@@ -149,21 +147,6 @@ body {
   background: rgba(255, 255, 255, 0.9);
   border-color: rgba(255, 255, 255, 0.9);
   color: var(--color-background-primary);
-}
-
-.domains {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 2.5rem;
-}
-
-.domain-tag {
-  font-size: 12px;
-  padding: 5px 12px;
-  border-radius: 20px;
-  border: 0.5px solid var(--color-border-secondary);
-  color: var(--color-text-secondary);
 }
 
 .section {
@@ -747,7 +730,6 @@ body.lightbox-open {
   }
 
   .hero {
-    padding-bottom: 2rem;
     margin-bottom: 2rem;
   }
 
@@ -821,13 +803,3 @@ body.lightbox-open {
   }
 }
 
-@media (max-width: 400px) {
-  .domains {
-    gap: 6px;
-  }
-
-  .domain-tag {
-    font-size: 11px;
-    padding: 4px 10px;
-  }
-}
